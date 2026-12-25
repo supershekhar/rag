@@ -1,0 +1,74 @@
+[
+  {
+    "method": "relevance_only",
+    "budget": "0.8",
+    "questions": 362,
+    "paired": 362
+  },
+  {
+    "method": "relevance_only",
+    "budget": "0.6",
+    "questions": 362,
+    "paired": 362
+  },
+  {
+    "method": "relevance_only",
+    "budget": "0.4",
+    "questions": 362,
+    "paired": 362
+  },
+  {
+    "method": "relevance_only",
+    "budget": "0.2",
+    "questions": 362,
+    "paired": 362
+  },
+  {
+    "method": "cs:combo:0.6:mmr0.6",
+    "budget": "0.8",
+    "questions": 382,
+    "paired": 362
+  },
+  {
+    "method": "cs:combo:0.6:mmr0.6",
+    "budget": "0.6",
+    "questions": 382,
+    "paired": 362
+  },
+  {
+    "method": "cs:combo:0.6:mmr0.6",
+    "budget": "0.4",
+    "questions": 382,
+    "paired": 362
+  },
+  {
+    "method": "cs:combo:0.6:mmr0.6",
+    "budget": "0.2",
+    "questions": 382,
+    "paired": 362
+  },
+  {
+    "method": "learned:mlp:mmr0.6",
+    "budget": "0.8",
+    "questions": 382,
+    "paired": 362
+  },
+  {
+    "method": "learned:mlp:mmr0.6",
+    "budget": "0.6",
+    "questions": 382,
+    "paired": 362
+  },
+  {
+    "method": "learned:mlp:mmr0.6",
+    "budget": "0.4",
+    "questions": 382,
+    "paired": 362
+  },
+  {
+    "method": "learned:mlp:mmr0.6",
+    "budget": "0.2",
+    "questions": 382,
+    "paired": 362
+  }
+]

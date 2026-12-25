@@ -1,0 +1,8 @@
+-r requirements.txt
+# Requires CUDA-enabled PyTorch. See README for the recorded T4 environment.
+torch
+transformers
+accelerate
+bitsandbytes
+sentence-transformers
+datasets

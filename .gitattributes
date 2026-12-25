@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.jsonl -text
+*.csv -text
+*.png binary
+*.woff binary
+*.gz binary
+*.npz binary
+*.joblib binary
+*.html -text
